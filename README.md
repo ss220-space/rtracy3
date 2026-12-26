@@ -12,6 +12,14 @@ Works with Tracy 0.14 and 0.15 (protocol 82 and 83)
 
 This server allow partial streaming of large snapshots to prevent huge memory usage
 
+## This fork
+
+`ss220-space/rtracy3` follows [`auxtools/rtracy3`](https://github.com/auxtools/rtracy3)
+and is used with [`ss220-space/byond-runtime`](https://github.com/ss220-space/byond-runtime).
+Its releases carry ready-made Linux and Windows binaries and are named after the
+version in `Cargo.toml` with a suffix, such as `v0.2.0-ss1984.1`. Fixes that are
+not specific to the SS1984 server are offered upstream.
+
 ## The file it reads
 
 Only `.utracy` **v3**, which is what byond-tracy writes: chunked, with
